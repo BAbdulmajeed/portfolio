@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Portfolio — Eng. Abdulmajeed Barasheed</title>
+<style>
+:root {
+    --bg-dark: #1c1c1c;
+    --bg-box: #2c2c2c;
+    --text-light: #e0e0e0;
+    --text-gray: #aaa;
+    --accent: #1f6feb;
+}
+* { box-sizing: border-box; margin:0; padding:0; }
+body {
+    font-family: "Roboto", sans-serif;
+    background: radial-gradient(circle at center, #1c1c1c 0%, #111 70%, #000 100%);
+    color: var(--text-light);
+    min-height: 100vh;
+    margin: 0;
+}
+header {
+    display:flex; justify-content:space-between; align-items:center;
+    background: #111; padding:10px 20px; position:sticky; top:0; z-index:10;
+}
+header .brand { font-size:1.4em; font-weight:bold; text-align:center; flex:1; }
+header button {
+    background:transparent; border:1px solid #555; padding:6px 12px; border-radius:6px;
+    cursor:pointer; color:var(--text-light); font-weight:bold;
+    transition: all 0.3s ease;
+}
+header button:hover { background:var(--accent); border-color:var(--accent); color:#fff; }
+header img { width:40px; height:40px; border-radius:5px; object-fit:cover; }
+
+.container { max-width:800px; margin:60px auto; padding:0 20px; text-align:center; }
+.name { font-size:28px; font-weight:bold; margin-bottom:5px; }
+.profession { font-size:16px; color:var(--text-gray); margin-bottom:40px; }
+.box { border:1px solid var(--accent); background:var(--bg-box); border-radius:10px; padding:20px; margin-bottom:25px; text-align:right; }
+.box h2 { color:#fff; text-align:center; margin-bottom:10px; }
+.box p { color:var(--text-gray); line-height:1.7; }
+.cert-text {
+    color: var(--text-gray);
+    line-height: 1.7;
+    text-align: center;  /* This centers the text */
+}
+
+.contact { margin-top:50px; padding:20px; text-align:center; }
+.contact h2 { font-size:22px; color:#fff; margin-bottom:10px; }
+.contact p { margin:5px 0; color:var(--text-gray); }
+.icons { margin-top:10px; }
+.icon-btn { display:inline-flex; align-items:center; justify-content:center; margin:0 8px; text-decoration:none; width:34px; height:34px; border-radius:50%; transition:transform 0.2s; }
+.icon-btn:hover { transform:scale(1.1); }
+</style>
+</head>
+<body>
+
+<header>
+    <button onclick="window.location.href='index.html'">EN</button>
+    <div class="brand">معرض الأعمال</div>
+    <img src="AIimage.jpg" />
+</header>
+
+<div class="container">
+    <div class="name">م. عبدالمجيد بارشيد</div>
+    <div class="profession">مطوّر روبوتات وأتمتة — التركيز على تحقيق القيمة التجارية</div>
+
+    <div class="box">
+        <h2>نبذة عني</h2>
+        <p>
+مطوّر روبوتات وبرامج أتمتة شغوف، يركّز على تحقيق القيمة التجارية من خلال التقنية.<br><br>
+يصمم ويطوّر حلول أتمتة ذكية تعمل على تحسين العمليات وتقليل التكاليف ورفع الكفاءة في مختلف المؤسسات.<br><br>
+يربط بين الابتكار التقني والاستراتيجية التجارية — محولاً الأتمتة من أداة تشغيلية خلفية إلى محرك للنمو والأداء.<br><br>
+يسعى باستمرار لاكتشاف التقنيات الناشئة وضمان توافق كل حل مع الأهداف المؤسسية والتحول الرقمي المستدام.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>الشهادات</h2>
+        <p class="cert-text">
+- Automation Anywhere Essentials RPA Professional<br>
+- Coding Dojo - Robotic Process Automation (RPA)
+        </p>
+    </div>
+
+    <div class="contact">
+        <h2>التواصل</h2>
+        <p><strong>الهاتف:</strong> <span dir="ltr">+966539889212</span></p>
+        <div class="icons">
+            <!-- WhatsApp -->
+            <a class="icon-btn" href="https://wa.me/966539889212" target="_blank" title="WhatsApp">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path fill="#25D366" d="M20.52 3.48A11.94 11.94 0 0012 .04C5.63.04.92 4.75.92 11.13c0 1.96.5 3.86 1.45 5.55L.04 23.96l7.64-2.01a11.06 11.06 0 005.3 1.28h.02c6.37 0 11.08-4.71 11.08-11.09 0-3-1.17-5.79-3.26-7.66z"/>
+                </svg>
+            </a>
+            <!-- LinkedIn -->
+            <a class="icon-btn" href="https://www.linkedin.com/in/abdulmajeed-barasheed/" target="_blank" title="LinkedIn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path fill="#0A66C2" d="M4.98 3.5C3.34 3.5 2 4.84 2 6.48c0 1.63 1.34 2.97 2.98 2.97 1.63 0 2.97-1.34 2.97-2.97C7.95 4.84 6.61 3.5 4.98 3.5zM2.4 21.5h5.15V9H2.4v12.5zM16.45 8.96c-2.36 0-3.78 1.27-4.4 2.42h-.05V9H7v12.5h5.15v-6.6c0-.35.03-.7.13-.95.28-.7.91-1.43 1.96-1.43 1.39 0 1.95 1.08 1.95 2.67v6.31H21V14c0-2.77-1.47-5.04-4.55-5.04z"/>
+                </svg>
+            </a>
+            <!-- Email -->
+            <a class="icon-btn" href="mailto:abdulmajeed.barasheed@gmail.com" title="Email">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path fill="#EA4335" d="M12 13.065l-11.99-8.5V20h23.98V4.565L12 13.065zM12 10.435l11.99-8.435H.01L12 10.435z"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
